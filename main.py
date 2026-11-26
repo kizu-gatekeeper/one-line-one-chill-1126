@@ -1,7 +1,7 @@
 """Entry for make.fun: One Line, One Chill.
 
-One single-sentence horror line: a baby monitor, your own voice,
-and an obituary that knows too much.
+One single-sentence horror line, built to chill in one breath:
+a baby monitor, your own voice, and an obituary that knows too much.
 """
 import os
 
